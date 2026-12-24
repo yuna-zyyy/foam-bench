@@ -11,7 +11,7 @@ A small lab tool for shampoo foam tests. It answers three questions:
 ## How it works
 
 1. **Plan:** name the ingredient and the surfactants, and get a list of runs
-2. **Run:** type in foam heights, or paste a table from Excel
+2. **Run:** type in foam heights, paste a table from Excel, or read them from photos
 3. **Analyze:** see which changes are bigger than the margin of error
 4. **Optimize:** drag a bar to estimate a ratio you have not tested
 
